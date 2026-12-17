@@ -1,0 +1,9 @@
+# NAME: LocationDKS
+# AUTHOR: YYDS666
+# UPDATED: 2026-12-18 05:35:29
+# TOTAL: 5
++.amemv.com
++.apissl.ksapisrv.com
++.douyinvod.com
++.edith.xiaohongshu.com
++.gifshow.com
