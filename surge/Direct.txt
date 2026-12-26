@@ -1,0 +1,21 @@
+# NAME: Direct
+# AUTHOR: YYDS666
+# UPDATED: 2026-12-26 14:53:11
+# TOTAL: 17
+DOMAIN-SUFFIX,checkip.dyndns.org
+DOMAIN-SUFFIX,checkipv6.dyndns.org
+DOMAIN-SUFFIX,cloudstudio.work
+DOMAIN-SUFFIX,cocopilot.org
+DOMAIN-SUFFIX,czzyvideo.com
+DOMAIN-SUFFIX,ghp.ci
+DOMAIN-SUFFIX,gradio.live
+DOMAIN-SUFFIX,iqiyis.com
+DOMAIN-SUFFIX,istoreos.com
+DOMAIN-SUFFIX,kelee.one
+DOMAIN-SUFFIX,musicbrainz.org
+DOMAIN-SUFFIX,ngrok-free.app
+DOMAIN-SUFFIX,ntp.org
+DOMAIN-SUFFIX,quickconnect.to
+DOMAIN-SUFFIX,steamcontent.com
+DOMAIN-KEYWORD,quickconnect
+PROCESS-NAME,zerotier-one
